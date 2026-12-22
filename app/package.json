@@ -1,0 +1,20 @@
+{
+  "name": "perfecting-saints-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Perfecting Saints church app: Angular PWA (apps/web) + Express API (apps/api)",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "start:api": "npm run start -w apps/api",
+    "dev:api": "npm run dev -w apps/api",
+    "start:web": "npm run start -w apps/web",
+    "build:web": "npm run build -w apps/web",
+    "build:api": "npm run build -w apps/api",
+    "build": "npm run build -w apps/api && npm run build -w apps/web",
+    "test:api": "npm run test -w apps/api",
+    "seed": "npm run seed -w apps/api"
+  }
+}

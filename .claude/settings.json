@@ -1,0 +1,38 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "action": "run",
+        "command": "npm run format"
+      },
+      {
+        "action": "run",
+        "command": "npm run lint"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "action": "block",
+        "command": "rm -rf"
+      },
+      {
+        "action": "block",
+        "command": "git push --force"
+      },
+      {
+        "action": "block",
+        "command": "edit .env"
+      }
+    ],
+    "Stop": [
+      {
+        "action": "run",
+        "command": "npm test"
+      },
+      {
+        "action": "run",
+        "command": "npm run typecheck"
+      }
+    ]
+  }
+}

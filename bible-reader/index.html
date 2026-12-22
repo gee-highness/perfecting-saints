@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/bible/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    
+    <title>Bible Reader</title>
+    <meta name="description" content="A premium, modern, and offline-first Progressive Web App for reading the Bible." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bible Reader" />
+    <meta property="og:image" content="/bible/icon.svg" />
+
+    <!-- PWA Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="/bible/manifest.json" />
+    <meta name="theme-color" content="#1a1614" />
+    
+    <!-- Critical CSS Inline -->
+    <style>
+      /* Critical CSS - Minimal styles to prevent FOUC */
+      :root {
+        --bg-color: #fdf6e3;
+        --surface-color: rgba(253, 246, 227, 0.9);
+        --text-color: #5d4037;
+        --text-color-muted: #8d7b75;
+        --accent-color: #8b4513;
+        --accent-color-rgb: 139, 69, 19;
+        --border-color: rgba(139, 69, 19, 0.15);
+        --accent-text-color: #ffffff;
+        --danger-color: #dc2626;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        overflow: hidden;
+        height: 100vh;
+        width: 100vw;
+      }
+
+      #root {
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Initial loader styles */
+      #initial-loader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--bg-color);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition: opacity 0.5s ease-out;
+      }
+
+      #initial-loader.fade-out {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .initial-loader-icon {
+        width: 6rem;
+        height: 6rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .initial-loader-icon svg {
+        width: 100%;
+        height: 100%;
+        stroke: var(--accent-color);
+        stroke-width: 1.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      #loader-message {
+        font-family: serif;
+        font-size: 1.125rem;
+        color: var(--text-color);
+        margin-bottom: 1.5rem;
+        text-align: center;
+      }
+
+      #loader-progress-bar {
+        height: 100%;
+        background-color: var(--accent-color);
+        width: 0%;
+        transition: width 0.3s ease;
+        border-radius: 9999px;
+      }
+
+      #initial-logs {
+        font-family: monospace;
+        font-size: 0.75rem;
+        color: var(--text-color-muted);
+        opacity: 0.7;
+        max-height: 5rem;
+        overflow-y: auto;
+        text-align: center;
+        width: 100%;
+      }
+
+      /* Hide content until loaded */
+      .app-content {
+        opacity: 0;
+        transition: opacity 0.3s ease-in;
+      }
+
+      .app-content.loaded {
+        opacity: 1;
+      }
+    </style>
+
+    <script>
+      (function() {
+        try {
+          const storedThemeId = localStorage.getItem('theme_id');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const themeId = storedThemeId || (prefersDark ? 'dark-paper' : 'light-paper');
+          
+          const root = document.documentElement;
+          if (themeId.includes('dark')) root.classList.add('dark');
+          if (themeId.includes('theme-')) root.classList.add(themeId);
+        } catch (e) {
+          console.error('Theme init failed:', e);
+        }
+      })();
+    </script>
+
+    <!-- Non-critical CSS loaded asynchronously -->
+    <link rel="stylesheet" href="/index.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/index.css"></noscript>
+  </head>
+  <body>
+    <div id="initial-loader">
+      <div class="initial-loader-icon w-24 h-24 mb-6">
+         <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20v2H6.5A2.5 2.5 0 0 1 4 19.5v-11A2.5 2.5 0 0 1 6.5 3H20v14H6.5A2.5 2.5 0 0 1 4 14.5v-5zM19 5H7.5M19 7H7.5"></path>
+            <path d="M4 5.5A2.5 2.5 0 0 1 1.5 3H4v14h-2.5A2.5 2.5 0 0 1 4 14.5v-9z"></path>
+         </svg>
+      </div>
+      <p id="loader-message">Initializing...</p>
+      <div style="width: 12rem; height: 0.25rem; background-color: var(--border-color); border-radius: 9999px; overflow: hidden;">
+        <div id="loader-progress-bar"></div>
+      </div>
+      <div style="margin-top: 1rem; height: 5rem; width: 100%; max-width: 20rem; overflow: hidden; text-align: center;">
+          <div id="initial-logs"></div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script>
+        window.logToInitialLoader = function(message) {
+            const el = document.getElementById('loader-message');
+            const logs = document.getElementById('initial-logs');
+            if(el) el.textContent = message;
+            if(logs) {
+                const div = document.createElement('div');
+                div.textContent = message;
+                logs.prepend(div);
+            }
+        };
+
+        // Hide loader when app is ready
+        window.hideInitialLoader = function() {
+            const loader = document.getElementById('initial-loader');
+            if (loader) {
+                loader.classList.add('fade-out');
+                setTimeout(() => {
+                    if (loader.parentNode) {
+                        loader.parentNode.removeChild(loader);
+                    }
+                }, 500);
+            }
+        };
+
+        // Show app content when ready
+        window.showAppContent = function() {
+            const root = document.getElementById('root');
+            if (root) {
+                root.classList.add('loaded');
+            }
+        };
+    </script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "Bible Reader",
+  "short_name": "BibleReader", 
+  "description": "Beautiful offline Bible with holy typography",
+  "start_url": "/bible/",
+  "scope": "/bible/",
+  "display": "standalone",
+  "background_color": "#1a1815",
+  "theme_color": "#6D4C41",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/bible/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/bible/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["books", "education"]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Confirm delete dialog</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="position: relative; min-height: 700px; background: rgba(20,22,58,.55); display: grid; place-items: center; padding: 40px"><div class="card col" role="dialog" aria-label="Delete this event?" style="width: 100%; max-width: 480px; gap: 14px; box-shadow: 0 24px 60px rgba(20,22,58,.35)"><h2 class="h3">Delete this event?</h2><p class="sm muted">Watchnight Service and its 63 RSVPs will be removed. This cannot be undone.</p><div class="row-s" style="justify-content: flex-end"><a class="btn btn-ghost btn-sm" href="#">Cancel</a><a class="btn btn-ink btn-sm" href="#">Delete event</a></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":956}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

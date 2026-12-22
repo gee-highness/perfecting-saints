@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Register</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="phone">
+<div class="ph-top"><a href="MemberLogin.dc.html" aria-label="Back" style="color: var(--text); display: flex; min-height: 44px; align-items: center"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><h1 class="sp">Create your account</h1></div>
+<div class="ph-body"><div class="row-s"><span class="pill flame">Step 1 of 2</span><span class="sm muted">About you</span></div>
+<div class="col" style="gap: 12px"><div class="field"><label class="lbl" for="mr-name">Full name</label><input class="in" id="mr-name" type="text" placeholder="Name and surname"></div><div class="field"><label class="lbl" for="mr-cell">Cell number</label><input class="in" id="mr-cell" type="tel" placeholder="082 000 0000"></div><div class="field"><label class="lbl" for="mr-mail">Email (optional)</label><input class="in" id="mr-mail" type="email" placeholder=""></div><div class="field"><label class="lbl" for="mr-area">Suburb or area</label><input class="in" id="mr-area" type="text" placeholder="So we can suggest a group"></div><div class="field"><label class="lbl" for="mr-pw">Password</label><input class="in" id="mr-pw" type="password" placeholder="At least 8 characters"></div></div>
+<label class="chk" for="mr-consent"><input type="checkbox" id="mr-consent"><span>I agree that Perfecting Saints may store my details, as described in the <span style="color: var(--indigo)" class="b">privacy notice (POPIA)</span>.</span></label>
+<a class="btn btn-ink btn-block" href="MemberHome.dc.html">Continue</a>
+<p class="sm muted" style="text-align: center">Already have an account? <a class="b" href="MemberLogin.dc.html" style="color: var(--indigo)">Log in</a></p></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

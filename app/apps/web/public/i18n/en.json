@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "about": "About", "ministries": "Ministries", "events": "Events", "sermons": "Sermons", "groups": "Groups",
+    "prayer": "Prayer", "contact": "Contact", "login": "Member login", "myApp": "My app", "imNew": "I'm new"
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "close": "Close", "back": "Back", "search": "Search", "sending": "Sending...",
+    "loading": "Loading", "tryAgain": "Try again", "goHome": "Go to home", "offline": "You are offline. Changes will sync when you are back online."
+  },
+  "auth": {
+    "welcomeBack": "Welcome back", "login": "Log in", "signingIn": "Signing in...", "logout": "Sign out",
+    "forgot": "Forgot your password?", "createAccount": "Create an account", "newHere": "New to the app?",
+    "cellOrEmail": "Cell number or email", "password": "Password", "fullName": "Full name", "cell": "Cell number",
+    "email": "Email (optional)", "suburb": "Suburb or area", "consent": "I agree that Perfecting Saints may store my details, as described in the privacy notice (POPIA)."
+  },
+  "member": {
+    "home": "Home", "events": "Events", "word": "Word", "community": "Community", "me": "Me",
+    "nextService": "Next service", "rsvp": "RSVP", "checkInKids": "Check in kids", "todaysWord": "Today's word",
+    "announcements": "Announcements", "addToHome": "Add this app to your home screen"
+  },
+  "events": {
+    "upcoming": "Upcoming", "going": "Going", "past": "Past", "details": "Details", "rsvpNow": "RSVP now",
+    "yourName": "Your name", "howMany": "How many coming?", "share": "Share on WhatsApp", "readBible": "Read the Bible"
+  },
+  "bible": {
+    "title": "Bible", "reader": "Bible reader", "readChapter": "Read the chapter", "read": "Read",
+    "notBuilt": "Bible Reader is not built yet"
+  },
+  "a11y": {
+    "skip": "Skip to content", "dismiss": "Dismiss", "mainNav": "Main", "appNav": "App"
+  }
+}

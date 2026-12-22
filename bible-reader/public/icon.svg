@@ -1,0 +1,234 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define gradients and effects -->
+  <defs>
+    <!-- Leather gradients with more depth -->
+    <linearGradient id="coverGradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5D4037" />
+      <stop offset="30%" stop-color="#8B4513" />
+      <stop offset="70%" stop-color="#654321" />
+      <stop offset="100%" stop-color="#3E2723" />
+    </linearGradient>
+    
+    <linearGradient id="coverGradRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3E2723" />
+      <stop offset="30%" stop-color="#654321" />
+      <stop offset="70%" stop-color="#8B4513" />
+      <stop offset="100%" stop-color="#5D4037" />
+    </linearGradient>
+    
+    <!-- Spine gradient -->
+    <linearGradient id="spineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3E2723" />
+      <stop offset="20%" stop-color="#5D4037" />
+      <stop offset="50%" stop-color="#8B4513" />
+      <stop offset="80%" stop-color="#5D4037" />
+      <stop offset="100%" stop-color="#3E2723" />
+    </linearGradient>
+    
+    <!-- Page gradients -->
+    <linearGradient id="pageGradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8f6f2" />
+      <stop offset="100%" stop-color="#f5f2eb" />
+    </linearGradient>
+    
+    <linearGradient id="pageGradRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5f2eb" />
+      <stop offset="100%" stop-color="#f8f6f2" />
+    </linearGradient>
+    
+    <!-- Shadows and highlights -->
+    <linearGradient id="coverShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    
+    <linearGradient id="pageShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    
+    <!-- Leather texture pattern -->
+    <pattern id="leatherTexture" patternUnits="userSpaceOnUse" width="8" height="8">
+      <!-- Subtle leather grain -->
+      <path d="M0,8 L8,0 M2,8 L8,2 M4,8 L8,4 M6,8 L8,6" 
+            stroke="#3E2723" stroke-width="0.3" opacity="0.2"/>
+      <path d="M0,0 L8,8 M2,0 L8,6 M4,0 L8,4 M6,0 L8,2" 
+            stroke="#5D4037" stroke-width="0.2" opacity="0.15"/>
+    </pattern>
+    
+    <!-- Gold embossing effect -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B8860B" />
+    </linearGradient>
+    
+    <!-- Drop shadow filter -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" />
+      <feOffset dx="4" dy="4" result="offsetblur" />
+      <feFlood flood-color="#000000" flood-opacity="0.3" />
+      <feComposite in2="offsetblur" operator="in" />
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Drop shadow -->
+  <ellipse cx="100" cy="190" rx="45" ry="8" fill="#000000" opacity="0.2" />
+  
+  <!-- Book with shadow filter -->
+  <g filter="url(#dropShadow)">
+    
+    <!-- Left book cover with curved edges -->
+    <path d="M45,35 
+             C25,45 25,155 45,165 
+             L55,165 
+             C35,155 35,45 55,35 
+             Z" 
+          fill="url(#coverGradLeft)" />
+    <path d="M45,35 
+             C25,45 25,155 45,165 
+             L55,165 
+             C35,155 35,45 55,35 
+             Z" 
+          fill="url(#leatherTexture)" />
+    
+    <!-- Right book cover with curved edges -->
+    <path d="M155,35 
+             C175,45 175,155 155,165 
+             L145,165 
+             C165,155 165,45 145,35 
+             Z" 
+          fill="url(#coverGradRight)" />
+    <path d="M155,35 
+             C175,45 175,155 155,165 
+             L145,165 
+             C165,155 165,45 145,35 
+             Z" 
+          fill="url(#leatherTexture)" />
+    
+    <!-- Book spine with curvature -->
+    <path d="M55,35 
+             C50,35 45,40 45,45 
+             L45,155 
+             C45,160 50,165 55,165 
+             L60,165 
+             C65,165 70,160 70,155 
+             L70,45 
+             C70,40 65,35 60,35 
+             Z" 
+          fill="url(#spineGrad)" />
+    
+    <!-- Gold title on spine -->
+    <text x="57" y="100" 
+          transform="rotate(-90 57,100)" 
+          font-family="Georgia, serif" 
+          font-size="8" 
+          fill="url(#goldGrad)" 
+          text-anchor="middle"
+          font-weight="bold">
+      HOLY BIBLE
+    </text>
+    
+    <!-- Pages stack with curved edges -->
+    <!-- Main page block -->
+    <path d="M60,40 
+             C40,50 40,150 60,160 
+             L140,160 
+             C160,150 160,50 140,40 
+             Z" 
+          fill="url(#pageGradLeft)" 
+          stroke="#e8e2d2" 
+          stroke-width="0.5" />
+    
+    <!-- Individual page layers for depth -->
+    <path d="M62,42 
+             C44,51 44,149 62,158 
+             L138,158 
+             C156,149 156,51 138,42 
+             Z" 
+          fill="#ffffff" 
+          opacity="0.8" />
+    
+    <path d="M64,44 
+             C48,52 48,148 64,156 
+             L136,156 
+             C152,148 152,52 136,44 
+             Z" 
+          fill="#faf8f5" 
+          opacity="0.9" />
+    
+    <!-- Page content simulation -->
+    <g fill="#5d4037" font-family="Georgia, serif" font-size="4" opacity="0.6">
+      <!-- Left page text -->
+      <text x="70" y="60" font-size="3" font-weight="bold">GENESIS 1</text>
+      <text x="70" y="68">In the beginning God</text>
+      <text x="70" y="74">created the heaven</text>
+      <text x="70" y="80">and the earth.</text>
+      <text x="70" y="90">And the earth was</text>
+      <text x="70" y="96">without form, and void;</text>
+      
+      <!-- Right page text -->
+      <text x="110" y="60" font-size="3" font-weight="bold">JOHN 1</text>
+      <text x="110" y="68">In the beginning was</text>
+      <text x="110" y="74">the Word, and the Word</text>
+      <text x="110" y="80">was with God, and the</text>
+      <text x="110" y="86">Word was God.</text>
+    </g>
+    
+    <!-- Page edge details -->
+    <path d="M60,40 L140,40" 
+          stroke="#d4c8b0" 
+          stroke-width="0.8" />
+    <path d="M60,160 L140,160" 
+          stroke="#d4c8b0" 
+          stroke-width="0.8" />
+    
+    <!-- Cover shadows for depth -->
+    <path d="M55,35 
+             C50,35 45,40 45,45 
+             L45,155 
+             C45,160 50,165 55,165 
+             L55,35 Z" 
+          fill="url(#coverShadow)" />
+    
+    <path d="M60,40 
+             C40,50 40,150 60,160 
+             L60,40 Z" 
+          fill="url(#pageShadow)" />
+    
+    <!-- Gold corner decorations -->
+    <path d="M50,45 
+             C48,48 48,52 50,55 
+             C52,58 56,58 59,55 
+             C62,52 62,48 59,45 
+             C56,42 52,42 50,45 Z" 
+          fill="url(#goldGrad)" 
+          opacity="0.8" />
+    
+    <path d="M150,45 
+             C152,48 152,52 150,55 
+             C148,58 144,58 141,55 
+             C138,52 138,48 141,45 
+             C144,42 148,42 150,45 Z" 
+          fill="url(#goldGrad)" 
+          opacity="0.8" />
+    
+    <!-- Ribbon bookmark -->
+    <path d="M100,40 
+             L105,35 
+             L110,40 
+             L110,180 
+             C108,178 106,178 105,180 
+             L100,180 
+             C98,178 96,178 95,180 
+             L95,40 Z" 
+          fill="#8B0000" />
+    <path d="M100,40 L110,40" 
+          stroke="#B22222" 
+          stroke-width="0.5" />
+  </g>
+</svg>

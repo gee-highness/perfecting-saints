@@ -1,0 +1,62 @@
+[
+    {
+        "id": "amplified",
+        "name": "AMP - Amplified Bible"
+    },
+    {
+        "id": "kjv",
+        "name": "KJV - King James Version"
+    },
+    {
+        "id": "esv",
+        "name": "ESV -English Standard Version"
+    },
+    {
+        "id": "niv",
+        "name": "NIV - New International Version"
+    },
+    {
+        "id": "ylt",
+        "name": "YLT - Young's Literal Translation"
+    },
+    {
+        "id": "web",
+        "name": "WEB - World English Bible",
+        "precache": false
+    },
+    {
+        "id": "asv",
+        "name": "ASV - American Standard Version (1901)",
+        "precache": false
+    },
+    {
+        "id": "bbe",
+        "name": "BBE - Bible in Basic English",
+        "precache": false
+    },
+    {
+        "id": "darby",
+        "name": "DBY - Darby Bible (1889)",
+        "precache": false
+    },
+    {
+        "id": "webster",
+        "name": "WBT - Webster Bible (1833)",
+        "precache": false
+    },
+    {
+        "id": "rotherham",
+        "name": "ROTH - Rotherham Emphasized Bible",
+        "precache": false
+    },
+    {
+        "id": "geneva",
+        "name": "GNV - Geneva Bible (1599)",
+        "precache": false
+    },
+    {
+        "id": "kjvs",
+        "name": "KJV+ - King James with Strong's numbers",
+        "precache": false
+    }
+]

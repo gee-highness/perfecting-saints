@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>First-time setup wizard</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="page" style="min-height: 900px; background: var(--bg); padding: 40px"><div class="wrap col" style="gap: 24px; max-width: 900px"><div class="row-s" style="gap: 10px"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-2 1-3.2 2-4.2.2 1.2.8 2 1.6 2.4C11.2 7.4 10.8 4.6 12 2z" fill="#F29A2E"/></svg><span class="h3">Set up Perfecting Saints</span></div><div class="row" style="gap: 8px"><span class="pill flame">1. Church details</span><span class="pill gray">2. Service times</span><span class="pill gray">3. Ministries</span><span class="pill gray">4. Team and roles</span><span class="pill gray">5. Import members</span><span class="pill gray">6. Finish</span></div><div class="card col" style="gap: 16px"><h1 class="h3">Church details</h1><div class="fgrid"><div class="field"><label class="lbl" for="su-n">Church name</label><input class="in" id="su-n" type="text" placeholder="Perfecting Saints"></div><div class="field"><label class="lbl" for="su-p">Pastor name</label><input class="in" id="su-p" type="text" placeholder=""></div><div class="field"><label class="lbl" for="su-ph">Office phone</label><input class="in" id="su-ph" type="tel" placeholder=""></div><div class="field"><label class="lbl" for="su-w">WhatsApp number</label><input class="in" id="su-w" type="tel" placeholder=""></div><div class="field"><label class="lbl" for="su-e">Email</label><input class="in" id="su-e" type="email" placeholder=""></div><div class="field"><label class="lbl" for="su-d">Website address</label><input class="in" id="su-d" type="text" placeholder="Your own domain, if you have one"></div></div><div class="field"><label class="lbl" for="su-a">Street address</label><input class="in" id="su-a" type="text" placeholder=""></div><div class="fgrid"><div class="field"><span class="lbl">Logo</span><div class="pic" style="height: 96px">Upload logo</div></div><div class="field"><span class="lbl">Brand colours</span><div class="row-s"><span class="av" style="background: #2C3190"></span><span class="av" style="background: #F29A2E"></span></div></div></div><div class="row" style="justify-content: space-between"><a class="btn btn-ghost btn-sm" href="AdminDash.dc.html">Skip for now</a><a class="btn btn-flame btn-sm" href="AdminSetup.dc.html">Next: service times</a></div></div><p class="sm muted">Each step can be changed later in Settings.</p></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":956}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

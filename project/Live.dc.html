@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live service</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="page">
+<dc-import name="SiteHeader" active="sermons" hint-size="100%,68px"></dc-import>
+<section class="sec"><div class="wrap"><div class="split" style="margin-top: 8px"><div class="main col" style="gap: 16px"><div class="row-s" style="gap: 12px"><span class="pill bad" style="font-size: 14px">● LIVE NOW</span><h1 class="h2">Sunday Service</h1></div><div class="pic" style="aspect-ratio: 16 / 9; background: var(--ink); color: #fff">Live stream player (YouTube or Facebook)</div><div class="row" style="justify-content: space-between"><span class="muted">Streaming from <span class="ph">[church name and location]</span>. Low data? Switch to audio only.</span><div class="row-s"><a class="btn btn-ghost btn-sm" href="#">Audio only</a><a class="btn btn-flame btn-sm" href="#"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Invite a friend</a></div></div>
+<div class="card col" style="gap: 12px"><h3 class="h3">Pray with us right now</h3><p class="muted">Send a request during the service. The prayer team sees it straight away.</p><div class="field"><label class="lbl" for="live-req">Your prayer request</label><textarea class="ta" id="live-req" placeholder="Share what you would like us to pray about"></textarea></div><div class="fgrid"><div class="field"><label class="lbl" for="live-name">Name (optional)</label><input class="in" id="live-name" type="text" placeholder=""></div><label class="chk" for="live-anon"><input type="checkbox" id="live-anon"><span>Keep it anonymous</span></label></div><a class="btn btn-ink btn-sm" href="#">Send request</a></div></div>
+<div class="side col" style="gap: 16px"><div class="card col-s"><span class="eyebrow">Between services</span><h3 class="h4">When we are not live</h3><p class="sm muted">This page shows a countdown and the last service replay.</p><div class="card card-s" style="background: var(--bg); text-align: center"><div class="h2">6 days 21 hours</div><div class="sm muted">until the next service</div></div></div><div class="card col-s"><h3 class="h4">Order of service</h3><ol style="margin: 0; padding-left: 20px" class="sm col-s"><li>Welcome and worship</li><li>Announcements</li><li>The Word</li><li>Altar call and prayer</li></ol></div></div></div></div></section>
+<dc-import name="SiteFooter" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1651}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

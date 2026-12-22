@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>I'm new</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="page">
+<dc-import name="SiteHeader" active="home" hint-size="100%,68px"></dc-import>
+<section class="phero"><div class="wrap col" style="gap: 14px"><span class="eyebrow">Plan your visit</span><h1 class="h1" style="font-size: clamp(36px, 5vw, 60px)">We saved you a seat.</h1><p class="lead">Everyone is welcome. Here is what to expect and how to let us know you are coming.</p><div class="row-s"><a class="btn btn-flame " href="#visit">Tell us you are coming</a><a class="btn btn-ghost-w " href="#decision">I gave my life to Christ</a></div></div></section><section class="sec"><div class="wrap"><h2 class="h2" style="margin-bottom: 20px">What a Sunday looks like</h2><div class="g4"><div class="card col-s"><span class="h2" style="color: var(--flame)">1</span><h3 class="h4">Arrive</h3><p class="sm muted">Ushers greet you and help with seating and parking.</p></div><div class="card col-s"><span class="h2" style="color: var(--flame)">2</span><h3 class="h4">Worship</h3><p class="sm muted">Sing with the congregation. Join in as you feel comfortable.</p></div><div class="card col-s"><span class="h2" style="color: var(--flame)">3</span><h3 class="h4">The Word</h3><p class="sm muted">A message from the Bible, with notes to follow.</p></div><div class="card col-s"><span class="h2" style="color: var(--flame)">4</span><h3 class="h4">Fellowship</h3><p class="sm muted">Meet people over tea. Ask us anything.</p></div></div></div></section><section class="sec sec-w"><div class="wrap"><div class="split"><div class="main col" style="gap: 20px"><h2 class="h2">Good to know</h2><div class="card card-s col-s"><h3 class="h4">How long is the service?</h3><p class="sm muted"><span class="ph">[Length]</span></p></div><div class="card card-s col-s"><h3 class="h4">What should I wear?</h3><p class="sm muted">Come as you are. Most people dress neat casual.</p></div><div class="card card-s col-s"><h3 class="h4">What about my children?</h3><p class="sm muted">Kids church runs during the service. Check-in is at the kids desk.</p></div><div class="card card-s col-s"><h3 class="h4">Where do I park?</h3><p class="sm muted"><span class="ph">[Parking information]</span></p></div></div>
+<div class="side col" style="gap: 20px"><div class="card col" style="gap: 14px" id="visit"><h2 class="h3">Let us know you are coming</h2><div class="field"><label class="lbl" for="nh-name">Your name</label><input class="in" id="nh-name" type="text" placeholder=""></div><div class="field"><label class="lbl" for="nh-cell">Cell number</label><input class="in" id="nh-cell" type="tel" placeholder=""></div><div class="field"><label class="lbl" for="nh-mail">Email</label><input class="in" id="nh-mail" type="email" placeholder=""></div><div class="field"><label class="lbl" for="nh-date">When are you visiting?</label><select class="sel" id="nh-date"><option>Sunday 27 December</option><option>Sunday 3 January</option><option>Not sure yet</option></select></div><div class="field"><label class="lbl" for="nh-hear">How did you hear about us?</label><select class="sel" id="nh-hear"><option>A friend or family</option><option>Facebook or TikTok</option><option>Google</option><option>Passing by</option><option>Other</option></select></div><label class="chk" for="nh-kids"><input type="checkbox" id="nh-kids"><span>I am bringing children</span></label><div class="field"><label class="lbl" for="nh-pref">Best way to reach you</label><select class="sel" id="nh-pref"><option>WhatsApp</option><option>Phone call</option><option>Email</option></select></div><label class="chk" for="nh-consent"><input type="checkbox" id="nh-consent"><span>I agree that Perfecting Saints may store and use my details to contact me, as described in the <a href="Privacy.dc.html" style="color: var(--indigo)">privacy notice (POPIA)</a>.</span></label><a class="btn btn-flame btn-block" href="#">Send</a></div>
+<div class="card-dark col" style="gap: 12px" id="decision"><span class="eyebrow">New in Christ</span><h3 class="h3">I gave my life to Christ</h3><p>Tell us so we can pray with you and walk with you.</p><div class="field"><label class="lbl" for="dc-name">First name</label><input class="in" id="dc-name" type="text" placeholder=""></div><div class="field"><label class="lbl" for="dc-cell">Cell number</label><input class="in" id="dc-cell" type="tel" placeholder=""></div><a class="btn btn-flame btn-block" href="#">Contact me</a></div></div></div></div></section>
+<dc-import name="SiteFooter" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2551}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

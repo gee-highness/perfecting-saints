@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Settings</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="phone">
+<div class="ph-top"><a href="Profile.dc.html" aria-label="Back" style="color: var(--text); display: flex; min-height: 44px; align-items: center"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><h1 class="sp">Settings</h1></div>
+<div class="ph-body"><div class="card card-s" style="padding: 0 14px"><div class="sgrp" style="color: var(--muted); padding-left: 0">Notifications</div><label class="li" for="ms-ev" style="min-height: 56px"><span class="sp"><span class="b" style="display: block">Event reminders</span></span><input class="sw" type="checkbox" role="switch" id="ms-ev" checked></label><label class="li" for="ms-an" style="min-height: 56px"><span class="sp"><span class="b" style="display: block">Announcements</span></span><input class="sw" type="checkbox" role="switch" id="ms-an" checked></label><label class="li" for="ms-dv" style="min-height: 56px"><span class="sp"><span class="b" style="display: block">Daily devotional, 06:00</span></span><input class="sw" type="checkbox" role="switch" id="ms-dv" checked></label><label class="li" for="ms-bd" style="min-height: 56px"><span class="sp"><span class="b" style="display: block">Birthdays</span></span><input class="sw" type="checkbox" role="switch" id="ms-bd"></label></div>
+<div class="card card-s col-s"><div class="sgrp" style="color: var(--muted); padding: 0">App</div><div class="field"><label class="lbl" for="ms-lang">Language</label><select class="sel" id="ms-lang"><option>English</option><option>isiZulu</option><option>isiXhosa</option><option>Sesotho</option><option>Afrikaans</option></select></div><label class="li" for="ms-ds"><span class="sp b">Data saver</span><input class="sw" type="checkbox" role="switch" id="ms-ds" checked></label></div>
+<div class="card card-s col-s"><div class="sgrp" style="color: var(--muted); padding: 0">Privacy</div><label class="chk" for="ms-list"><input type="checkbox" id="ms-list" checked><span>Show me in the member directory</span></label><a class="btn btn-ghost btn-sm" href="Privacy.dc.html">Download my data</a><a class="btn btn-ghost btn-sm" href="Privacy.dc.html" style="color: var(--bad)"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg>Delete my account</a></div></div>
+<nav class="tabs" aria-label="App"><a class="tab " href="MemberHome.dc.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Home</span></a><a class="tab " href="MyEvents.dc.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><span>Events</span></a><a class="tab " href="Plan.dc.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M9 7h6"/></svg><span>Word</span></a><a class="tab " href="Community.dc.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg><span>Community</span></a><a class="tab on" href="Profile.dc.html"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Me</span></a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

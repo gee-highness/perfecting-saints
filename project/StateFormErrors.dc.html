@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Form validation errors</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/484d7613a8741cfce743222e21d23705">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="phone">
+<div class="ph-top"><a href="MemberRegister.dc.html" aria-label="Back" style="color: var(--text); display: flex; min-height: 44px; align-items: center"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><h1 class="sp">Create your account</h1></div>
+<div class="ph-body"><div class="card card-s" style="background: var(--badbg); color: var(--bad)"><span class="sm b">Fix 2 things to continue</span></div><div class="field"><label class="lbl" for="fe-n">Full name</label><input class="in" id="fe-n" type="text" value="" aria-invalid="true" style="border-color: var(--bad)"><span class="hint" style="color: var(--bad)">Enter your name</span></div><div class="field"><label class="lbl" for="fe-c">Cell number</label><input class="in" id="fe-c" type="tel" value="082 12" aria-invalid="true" style="border-color: var(--bad)"><span class="hint" style="color: var(--bad)">A cell number has 10 digits</span></div><label class="chk" for="fe-k"><input type="checkbox" id="fe-k"><span>I agree to the privacy notice</span></label><a class="btn btn-ink btn-block" href="StateFormErrors.dc.html">Continue</a></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

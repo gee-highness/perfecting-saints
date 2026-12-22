@@ -1,0 +1,11 @@
+const L=require('./lib');
+const {ic,ph,pill,btn,av,pic,field,area,sel,chk,tbl,stat,chart,qr}=L;
+const card=(t,inner,x='',head='')=>`<div class="card col ${x}" style="gap: 14px">${t?`<div class="row" style="justify-content: space-between"><h2 class="h3">${t}</h2>${head}</div>`:''}${inner}</div>`;
+const search=(id,p='Search')=>`<div class="field" style="min-width: 240px"><label class="lbl" for="${id}" style="position: absolute; left: -9999px">${p}</label><input class="in" id="${id}" type="search" placeholder="${p}"></div>`;
+const act=(...b)=>`<div class="row-s">${b.join('')}</div>`;
+const sw=(id,label,on)=>`<label class="li" for="${id}" style="min-height: 52px"><span class="sp b sm">${label}</span><input class="sw" type="checkbox" role="switch" id="${id}"${on?' checked':''}></label>`;
+const name=(n)=>`<div class="row-s" style="flex-wrap: nowrap">${av(n)}<b>${n}</b></div>`;
+const ob=(t,h='#',k='ghost')=>btn(t,h,k,'btn-sm');
+const tl=(items)=>`<div class="col" style="gap: 0">${items.map(([d,t,b],i)=>`<div class="row" style="flex-wrap: nowrap; gap: 14px; align-items: flex-start"><div class="col-s" style="align-items: center; align-self: stretch"><span style="width: 12px; height: 12px; border-radius: 50%; background: #F29A2E; margin-top: 6px"></span>${i<items.length-1?'<span style="flex: 1; width: 2px; background: #E1E2F0; min-height: 28px"></span>':''}</div><div style="padding-bottom: 16px"><div class="b sm">${t}</div><div class="xs muted">${d}</div>${b?`<p class="sm" style="margin: 4px 0 0">${b}</p>`:''}</div></div>`).join('')}</div>`;
+const modal=(t,body,foot)=>`<div style="position: relative; min-height: 100%; background: rgba(20,22,58,.55); display: grid; place-items: center; padding: 40px"><div class="card col" role="dialog" aria-label="${t}" style="width: 100%; max-width: 480px; gap: 14px; box-shadow: 0 24px 60px rgba(20,22,58,.35)"><h2 class="h3">${t}</h2>${body}<div class="row-s" style="justify-content: flex-end">${foot}</div></div></div>`;
+module.exports={...L,card,search,act,sw,name,ob,tl,modal};
