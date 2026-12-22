@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import {
   Settings, Event, Sermon, Series, Group, Page, MediaItem, Announcement, Visitor, PrayerRequest,
   Testimony, CareRequest, VolunteerApplication, InboxMessage, Rsvp, FunctionRequest,

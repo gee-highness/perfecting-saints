@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import helmet from 'helmet';
+import helmetImport from 'helmet';
 import cookieParser from 'cookie-parser';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,7 +11,11 @@ import meRoutes from './routes/me.js';
 import adminRoutes from './routes/admin.js';
 import opsRoutes from './routes/ops.js';
 import { HttpError } from './lib/util.js';
-import type { NextFunction, Request, Response } from 'express';
+import type { NextFunction, Request, RequestHandler, Response } from 'express';
+import type { HelmetOptions } from 'helmet';
+
+// Vercel's type check can resolve helmet to its CommonJS types; this works with either set.
+const helmet = ((helmetImport as any).default ?? helmetImport) as (options?: HelmetOptions) => RequestHandler;
 
 export function createApp() {
   const app = express();

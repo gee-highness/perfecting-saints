@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { User, RefreshToken } from '../models.js';
 import {
   asyncHandler, ok, bad, unauthorised, conflict, E164, normaliseCell, hashPassword, checkPassword,
