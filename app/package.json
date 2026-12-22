@@ -1,5 +1,5 @@
 {
-  "name": "perfecting-saints-app",
+  "name": "perfecting-centre-app",
   "private": true,
   "version": "1.0.0",
   "description": "Perfecting Saints church app: Angular PWA (apps/web) + Express API (apps/api)",
